@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kezek — Электронная очередь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kezek</h1>
+        <p>Электронная очередь семейной клиники</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Получить талон</h2>
+
+            <form id="queueForm">
+                <label for="patientName">Ваше имя</label>
+                <input
+                    type="text"
+                    id="patientName"
+                    placeholder="Введите имя"
+                    required
+                >
+
+                <button type="submit">Получить номер</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Текущая очередь</h2>
+            <p>Сейчас обслуживается:</p>
+            <h2 id="currentNumber">0</h2>
+
+            <p>Ваш номер: <span id="yourNumber">—</span></p>
+            <p>Ожидание: <span id="waitTime">—</span></p>
+        </section>
+
+        <section class="card">
+            <h2>Список ожидания</h2>
+            <ul id="queueList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kezek | Omurzak Aidaraliev</p>
+    </footer>
+
+    <script src="logic.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
